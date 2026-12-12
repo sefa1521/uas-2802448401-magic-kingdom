@@ -1,7 +1,0 @@
-Check,Before,After,Reason
-Summary,"(20, 6)","(20, 6)",Clean labels and parse hours
-Hourly,"(20, 17)","(300, 3)",One key per ride and hour
-Wait gaps,12,0,Keep gaps only in the audit grid
-Model rows,300,288,Use known targets
-Repeated rows,0,0,Check unique keys
-Flagged waits,6,6,Retain plausible queues
