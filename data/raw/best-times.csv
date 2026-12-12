@@ -1,0 +1,21 @@
+attraction,average_wait_min,peak_wait_min,quietest_hour,busiest_hour,samples
+TRON Lightcycle / Run,58,160,8 AM,10 PM,2499
+Seven Dwarfs Mine Train,44,105,8 AM,6 PM,2480
+Peter Pan's Flight,40,85,8 AM,6 PM,2522
+Jingle Cruise,39,80,8 AM,5 PM,788
+Buzz Lightyear’s Space Ranger Spin,33,80,8 AM,6 PM,2536
+Jungle Cruise,32,85,8 AM,6 PM,1745
+Big Thunder Mountain Railroad,31,110,8 AM,6 PM,2343
+The Many Adventures of Winnie the Pooh,30,65,8 AM,6 PM,2426
+Space Mountain,28,115,8 AM,6 PM,2453
+Haunted Mansion,26,65,8 AM,12 PM,2456
+Tiana's Bayou Adventure,26,90,8 AM,6 PM,1602
+Pirates of the Caribbean,18,50,8 AM,12 PM,2369
+"Walt Disney World Railroad - Main Street, U.S.A.",18,20,9 AM,5 PM,825
+Walt Disney World Railroad - Fantasyland,17,30,9 AM,5 PM,824
+Enchanted Tales with Belle,17,60,9 AM,3 PM,1822
+Astro Orbiter,15,45,8 AM,6 PM,2581
+The Hall of Presidents,15,20,9 AM,9 AM,1905
+"""it's a small world""",14,50,8 AM,12 PM,2540
+Under the Sea - Journey of The Little Mermaid,14,55,8 AM,6 PM,2535
+Mickey's PhilharMagic,13,30,10 AM,8 AM,2510
